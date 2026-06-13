@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="/css/Style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="auth-card">
+        <h2>ERP Inventory System</h2>
+        <h3>Register</h3>
+
+        <input type="text" id="name" placeholder="Full Name">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+        <button onclick="register()">Register</button>
+
+        <p>
+            Already have an account?
+            <a href="/html/Login.html">Login</a>
+        </p>
+    </div>
+</div>
+
+<script>
+function register() {
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let confirmPassword =
+        document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword){
+        alert("Passwords do not match");
+        return;
+    }
+
+    alert("Registration Successful!");
+
+    window.location.href = "/html/Login.html";
+}
+</script>
+
+</body>
+</html>
